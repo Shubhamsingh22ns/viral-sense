@@ -1,0 +1,14 @@
+{
+    "name": "viralsense",
+    "version": "1.0.0",
+    "description": "Instagram Viral Post Detector",
+    "private": true,
+    "scripts": {
+        "backend": "cd backend && npm start",
+        "backend:dev": "cd backend && npm run dev",
+        "frontend": "cd frontend && npm run dev",
+        "seed": "node scripts/seed-accounts.js",
+        "scan": "node scripts/run-scan.js",
+        "install:all": "cd backend && npm install && cd ../frontend && npm install"
+    }
+}
